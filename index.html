@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的测试网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 GitHub Pages 测试站点</h1>
+            <p>这是一个带 JS 交互的示例网站</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>👋 欢迎</h2>
+                <p>如果你能看到这个页面，说明部署成功了！</p>
+                <p class="highlight">当前时间：<span id="time">--</span></p>
+            </section>
+
+            <section class="card">
+                <h2>🎮 点击计数器</h2>
+                <p>点击下方按钮，测试 JavaScript 是否正常工作</p>
+                <button id="clickBtn" class="btn-primary">点我！</button>
+                <p class="result">点击次数：<span id="count">0</span></p>
+            </section>
+
+            <section class="card">
+                <h2>🎨 颜色切换</h2>
+                <p>点击按钮切换背景主题</p>
+                <div class="color-btns">
+                    <button class="color-btn" data-color="default">默认</button>
+                    <button class="color-btn" data-color="dark">深色</button>
+                    <button class="color-btn" data-color="blue">蓝色</button>
+                    <button class="color-btn" data-color="green">绿色</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>✍️ 留言板</h2>
+                <div class="input-group">
+                    <input type="text" id="messageInput" placeholder="输入一条消息...">
+                    <button id="addMessage" class="btn-primary">添加</button>
+                </div>
+                <ul id="messageList" class="message-list"></ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>部署在 GitHub Pages | 由 <span id="username">sbx1992sbx</span> 创建</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
